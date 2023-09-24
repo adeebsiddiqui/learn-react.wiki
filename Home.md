@@ -47,4 +47,4 @@ State is a special property of only class components. It is not available in fun
 State is managed from inside a single component.  
 Everytime when state of a component changes, the component responds by re-rendering content to user.  
 State must be initialized when a component is created.  
-State can only be updated using the function 'setState'.
+State can only be updated using the function `setState`.
